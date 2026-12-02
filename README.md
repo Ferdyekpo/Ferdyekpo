@@ -8,7 +8,7 @@ Currently <b>AI & Data Specialist at Visyon</b>, a mental health and wellbeing c
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ferdinandekpo/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://ferdinandekpo.com"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.ferdinandekpo.com"><img src="https://img.shields.io/badge/Portfolio-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:sirferdyekpo@gmail.com"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
